@@ -1,4 +1,4 @@
-# Build Runner 3D
+# Build Runner
 
 Build a path, avoid traps, and guide your runner to the finish line in this casual game of timing and precision.
 
